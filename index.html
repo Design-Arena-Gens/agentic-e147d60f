@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Meesho SKU Generator ? Tecno Pova 7</title>
+    <meta name="description" content="Generate clean, consistent SKU IDs for Meesho, with Tecno Pova 7 prefilled." />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header class="header">
+        <h1>Meesho SKU Generator</h1>
+        <p class="subtitle">Fast, consistent SKUs for your listings</p>
+      </header>
+
+      <section class="card" aria-labelledby="prefill-heading">
+        <div class="card-header">
+          <h2 id="prefill-heading">Quick answer: Tecno Pova 7 SKU</h2>
+        </div>
+        <div class="prefill-row">
+          <code id="prefill-sku" class="sku">MSH-TECNO-POVA7-BLK-8GB128-NEW-0001</code>
+          <button id="copy-prefill" class="btn" data-copy-target="#prefill-sku">Copy</button>
+        </div>
+        <p class="hint">Example format ? customize yours below and copy instantly.</p>
+      </section>
+
+      <section class="card" aria-labelledby="builder-heading">
+        <div class="card-header">
+          <h2 id="builder-heading">Build your SKU</h2>
+        </div>
+        <form id="sku-form" class="form" autocomplete="off">
+          <div class="grid">
+            <div class="field">
+              <label for="marketplace">Marketplace</label>
+              <select id="marketplace" name="marketplace">
+                <option value="MSH" selected>Meesho</option>
+                <option value="AMZ">Amazon</option>
+                <option value="FK">Flipkart</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="brand">Brand</label>
+              <input id="brand" name="brand" placeholder="e.g., Tecno" value="Tecno" required />
+            </div>
+            <div class="field">
+              <label for="model">Model</label>
+              <input id="model" name="model" placeholder="e.g., Pova 7" value="Pova 7" required />
+            </div>
+            <div class="field">
+              <label for="color">Color</label>
+              <input id="color" name="color" placeholder="e.g., Black" value="Black" />
+            </div>
+            <div class="field">
+              <label for="storage">Storage</label>
+              <input id="storage" name="storage" placeholder="e.g., 8GB/128GB" value="8GB/128GB" />
+            </div>
+            <div class="field">
+              <label for="condition">Condition</label>
+              <select id="condition" name="condition">
+                <option value="NEW" selected>NEW</option>
+                <option value="REF">REF</option>
+                <option value="USED">USED</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="suffix">Numeric Suffix</label>
+              <input id="suffix" name="suffix" placeholder="auto or 4 digits" />
+            </div>
+          </div>
+
+          <div class="actions">
+            <button type="button" id="generate" class="btn primary">Generate SKU</button>
+            <button type="button" id="copy" class="btn" data-copy-target="#output">Copy</button>
+          </div>
+
+          <div class="output">
+            <label for="output">Result</label>
+            <output id="output" class="sku" aria-live="polite">MSH-TECNO-POVA7-BLK-8GB128-NEW-0001</output>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="tips-heading">
+        <div class="card-header">
+          <h2 id="tips-heading">Suggested format</h2>
+        </div>
+        <ul class="tips">
+          <li><strong>Prefix</strong>: Marketplace (e.g., MSH for Meesho)</li>
+          <li><strong>Brand</strong>: Alphanumeric, no spaces (TECNO)</li>
+          <li><strong>Model</strong>: Compact form (POVA7)</li>
+          <li><strong>Variant</strong>: Color + Storage (BLK + 8GB128)</li>
+          <li><strong>Condition</strong>: NEW/REF/USED</li>
+          <li><strong>Suffix</strong>: 4 digits for uniqueness</li>
+        </ul>
+      </section>
+
+      <footer class="footer">
+        <span>Made for quick listing setup.</span>
+      </footer>
+    </main>
+
+    <script src="/app.js" defer></script>
+  </body>
+</html>
